@@ -1,0 +1,11 @@
+{
+    "asset": "6cf60f2748a839f42a0dd6287d39e5bb",
+    "fileName": "019a1214-1b78-7bc3-a6d4-905b312d591c.pose.json",
+    "prompt": "A sword swinging animation for a game character, matching the script's functionality.",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 239777462,
+    "w3CTraceId": "7b95031563f2bd776ec3e507108cae98",
+    "isTrimmed": false
+}
